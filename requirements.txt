@@ -1,9 +1,0 @@
-Flask
-PyPDF2
-numpy
-PyMuPDF
-sentence-transformers
-faiss-cpu
-joblib
-textblob
-gunicorn
